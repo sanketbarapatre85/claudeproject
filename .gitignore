@@ -1,14 +1,12 @@
+### Build output ###
 target/
 !.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-.kotlin
+build/
+out/
+bin/
 
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -28,12 +26,23 @@ target/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
 ### VS Code ###
 .vscode/
 
-### Mac OS ###
+### OS ###
 .DS_Store
+Thumbs.db
+Desktop.ini
+
+### Logs, local config, secrets ###
+*.log
+logs/
+.env
+.env.*
+application-local.properties
+application-local.yml
+hs_err_pid*
+
+### Claude local settings ###
+.claude/settings.local.json
